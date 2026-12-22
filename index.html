@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Banyubancar Travel | Pemesanan</title>
+
+    <link rel="stylesheet" href="PaketBB.css">
+    <script src="PaketBB.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <div class="brand">
+                <img src="Logo.png" alt="Logo Banyubancar" class="logo">
+
+                <div class="brand-text">
+                    <h1>
+                        <span class="blue">Banyu</span><span class="red">bancar</span>
+                    </h1>
+                    <p>Best for your trip</p>
+                    <p class="route-info">
+                        Travel Batu Malang Gresik Lamongan Tuban PP
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- FORM PEMESANAN -->
+    <main class="main-content">
+
+        <section class="booking-card">
+
+            <div class="card-header">
+                <h2>Form Pemesanan Pengiriman Paket</h2>
+            </div>
+
+            <form id="bookingForm">
+
+                <!-- 1. TANGGAL -->
+                <div class="form-group">
+                    <label for="tanggal">
+                        Tanggal : <span class="required"></span>
+                    </label>
+                    <input type="date" id="tanggal" name="tanggal" required>
+                </div>
+
+                <!-- 2. RUTE DAN WAKTU -->
+                <div class="form-group">
+                    <label for="jadwal">
+                        Rute &amp; Waktu : <span class="required"></span>
+                    </label>
+
+                    <select id="jadwal" name="jadwal" required>
+                        <option value="" disabled selected>
+                            -- Pilih Rute &amp; Waktu --
+                        </option>
+
+                        <optgroup label="Dari Malang">
+                            <option>Dari Malang 06:00</option>
+                            <option>Dari Malang 15:00</option>
+                        </optgroup>
+
+                        <optgroup label="Dari Tuban">
+                            <option>Dari Tuban 06:00</option>
+                            <option>Dari Tuban 13:00</option>
+                        </optgroup>
+
+                        <optgroup label="Dari Lamongan">
+                            <option>Dari Lamongan 07:00</option>
+                            <option>Dari Lamongan 14:00</option>
+                        </optgroup>
+
+                        <optgroup label="Dari Gresik">
+                            <option>Dari Gresik 09:00</option>
+                            <option>Dari Gresik 15:00</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <!-- 3. NAMA PENGIRIM -->
+                <div class="form-group">
+                    <label for="namaPengirim">
+                        Nama Pengirim : <span class="required"></span>
+                    </label>
+                    <input type="text" id="namaPengirim" name="namaPengirim" required>
+                </div>
+
+                <!-- 4. NO HP PENGIRIM -->
+                <div class="form-group">
+                    <label for="nohpPengirim">
+                        No HP Pengirim : <span class="required"></span>
+                    </label>
+                    <input type="tel" id="nohpPengirim" name="nohpPengirim" required>
+                </div>
+
+                <!-- 5. ALAMAT PENGIRIM -->
+                <div class="form-group">
+                    <label for="alamatPengirim">
+                        Alamat Pengirim : <span class="required"></span>
+                    </label>
+                    <input type="text" id="alamatPengirim" name="alamatPengirim" required>
+                </div>
+
+                <!-- 6. NAMA PENERIMA -->
+                <div class="form-group">
+                    <label for="namaPenerima">
+                        Nama Penerima : <span class="required"></span>
+                    </label>
+                    <input type="text" id="namaPenerima" name="namaPenerima" required>
+                </div>
+
+                <!-- 7. NO HP PENERIMA -->
+                <div class="form-group">
+                    <label for="nohpPenerima">
+                        No HP Penerima : <span class="required"></span>
+                    </label>
+                    <input type="tel" id="nohpPenerima" name="nohpPenerima" required>
+                </div>
+
+                <!-- 8. ALAMAT PENERIMA -->
+                <div class="form-group">
+                    <label for="alamatPenerima">
+                        Alamat Penerima : <span class="required"></span>
+                    </label>
+                    <input type="text" id="alamatPenerima" name="alamatPenerima" required>
+                </div>
+
+                <!-- 9. UKURAN PAKET -->
+                <div class="form-group">
+                    <label for="ukuranPaket">
+                        Ukuran Paket (P x L x T) : <span class="required"></span>
+                    </label>
+                    <input type="text" id="ukuranPaket" name="ukuranPaket" required>
+                </div>
+
+                <!-- 10. ISI PAKET -->
+                <div class="form-group">
+                    <label for="isiPaket">
+                        Isi Paket : <span class="required"></span>
+                    </label>
+                    <input type="text" id="isiPaket" name="isiPaket" required>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    Kirim Pemesanan
+                </button>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        Banyubancar Travel
+    </footer>
+
+</body>
+
+</html>

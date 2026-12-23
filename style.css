@@ -349,8 +349,4 @@ body {
     font-weight: 400 !important;
     opacity: 1 !important;
 }
-/* Warna khusus untuk label Penerima */
-.form-group label.label-penerima {
-    color: #bd222c !important;
-    -webkit-text-fill-color: #bd222c !important;
-}
+

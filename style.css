@@ -359,12 +359,21 @@ body {
 }
 
 
-/* Warna biru untuk label & teks input penerima */
+/* Warna biru HANYA untuk label penerima */
 
-.form-group.penerima-group label,
-.form-group.penerima-group input,
-.form-group.penerima-group input:focus {
+.form-group.penerima-group label {
     color: var(--primary) !important;
     -webkit-text-fill-color: var(--primary) !important;
-    caret-color: var(--primary);
+}
+
+
+/* Pastikan teks ketikan di kolom penerima tetap hitam */
+
+.form-group.penerima-group input,
+.form-group.penerima-group input:focus,
+.form-group.penerima-group textarea,
+.form-group.penerima-group textarea:focus {
+    color: var(--text) !important;
+    -webkit-text-fill-color: var(--text) !important;
+    caret-color: var(--text);
 }

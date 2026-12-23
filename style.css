@@ -349,3 +349,23 @@ body {
     font-weight: 400 !important;
     opacity: 1 !important;
 }
+
+
+/* Jarak pemisah antara Alamat Pengirim dan Nama Penerima */
+
+.jarak-atas {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px dashed #cbd5df;
+}
+
+
+/* Warna biru untuk label & teks input penerima */
+
+.form-group.penerima-group label,
+.form-group.penerima-group input,
+.form-group.penerima-group input:focus {
+    color: var(--primary) !important;
+    -webkit-text-fill-color: var(--primary) !important;
+    caret-color: var(--primary);
+}

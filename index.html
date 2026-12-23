@@ -6,9 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Banyubancar Travel | Pemesanan</title>
-<link rel="icon" type="image/png" href="Logo.png">
+    <link rel="icon" type="image/png" href="Logo.png">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+
+    <!-- Perintah CSS langsung di HTML untuk membedakan warna label Penerima -->
+    <style>
+        .form-group label.label-penerima {
+            color: #bd222c !important;
+            -webkit-text-fill-color: #bd222c !important;
+        }
+    </style>
 </head>
 
 <body>
@@ -108,7 +116,7 @@
                     <input type="text" id="alamatPengirim" name="alamatPengirim" placeholder="Masukkan alamat pengirim" required>
                 </div>
 
-<!-- 6. NAMA PENERIMA -->
+                <!-- 6. NAMA PENERIMA -->
                 <div class="form-group">
                     <label for="namaPenerima" class="label-penerima">
                         Nama Penerima : <span class="required"></span>

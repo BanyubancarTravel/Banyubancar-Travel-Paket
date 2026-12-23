@@ -369,3 +369,8 @@ body {
     -webkit-text-fill-color: var(--primary) !important;
     caret-color: var(--primary);
 }
+@media (prefers-color-scheme: dark) {
+  .teks-merah {
+    color: #ef4444; /* Atau kode warna merah terang lain yang masih tajam */
+  }
+}

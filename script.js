@@ -86,19 +86,22 @@ form.addEventListener("submit", function(event) {
     }
 
     // FORMAT PESAN WHATSAPP
+// FORMAT PESAN WHATSAPP
     const pesan =
         `Tanggal : ${formatTanggal(tanggal)}
 Rute & Waktu : ${jadwal}
 
-Nama Pengirim : ${namaPengirim}
-No HP Pengirim : ${nohpPengirim}
-Alamat Pengirim : ${alamatPengirim}
+PENGIRIM
+Nama : ${namaPengirim}
+No HP : ${nohpPengirim}
+Alamat : ${alamatPengirim}
 
-Nama Penerima : ${namaPenerima}
-No HP Penerima : ${nohpPenerima}
-Alamat Penerima : ${alamatPenerima}
+PENERIMA
+Nama : ${namaPenerima}
+No HP : ${nohpPenerima}
+Alamat : ${alamatPenerima}
 
-Ukuran Paket (P x L x T) : ${ukuranPaket}
+Ukuran Paket : ${ukuranPaket}
 Isi Paket : ${isiPaket}`;
 
     const url =

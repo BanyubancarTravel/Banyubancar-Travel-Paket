@@ -16,7 +16,7 @@
     --text: #17201f;
     --secondary: #505957;
     --danger: #d83131;
-    --placeholder: #777e7d;
+    --placeholder: #17201f;
 }
 
 body {
@@ -168,7 +168,7 @@ body {
 .form-group input::placeholder {
     color: var(--placeholder);
     -webkit-text-fill-color: var(--placeholder);
-    font-weight: 400;
+    font-weight: 600;
     opacity: 1;
 }
 
@@ -306,16 +306,6 @@ body {
 }
 
 
-/* Teks contoh sebelum kolom diisi */
-
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-    color: #777e7d;
-    -webkit-text-fill-color: #777e7d;
-    opacity: 1;
-}
-
-
 /* Tulisan yang diketik pada kolom form */
 
 .form-group input,
@@ -344,9 +334,8 @@ body {
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: #777e7d !important;
-    -webkit-text-fill-color: #777e7d !important;
-    font-weight: 400 !important;
+    color: #17201f !important;
+    -webkit-text-fill-color: #17201f !important;
+    font-weight: 600 !important;
     opacity: 1 !important;
 }
-

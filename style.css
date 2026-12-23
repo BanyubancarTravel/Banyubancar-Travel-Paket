@@ -7,7 +7,7 @@
 }
 
 :root {
-    color-scheme: light;
+    color-scheme: light only;
     --background: #eef0f5;
     --card: #fafafa;
     --primary: #197ac4;
@@ -149,14 +149,13 @@ body {
     border: 1px solid var(--border);
     border-radius: 13px;
     background-color: var(--card);
-    /* Warna teks sama dengan judul dan label */
     color: var(--text);
     -webkit-text-fill-color: var(--text);
     caret-color: var(--text);
     font-family: inherit;
     font-size: 14px;
     font-weight: 400;
-    color-scheme: light;
+    color-scheme: light only;
     opacity: 1;
     outline: none;
     transition: border-color 0.2s, box-shadow 0.2s;
@@ -368,9 +367,4 @@ body {
     color: var(--primary) !important;
     -webkit-text-fill-color: var(--primary) !important;
     caret-color: var(--primary);
-}
-@media (prefers-color-scheme: dark) {
-  .teks-merah {
-    color: #ef4444; /* Atau kode warna merah terang lain yang masih tajam */
-  }
 }
